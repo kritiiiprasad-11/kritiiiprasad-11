@@ -25,41 +25,34 @@ I enjoy turning ideas into practical applications and learning how different tec
 
 ### 🛠️ Tech Stack
 
-**Languages**
-<br>
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-
-**Frontend**
-<br>
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-
-**Backend, Databases & AI**
-<br>
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat)
-
-**Tools & Platforms**
-<br>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black)
+<p>
+  <strong>Languages</strong><br>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js" alt="C, C++, Python, JavaScript">
+</p>
+<p>
+  <strong>Frontend</strong><br>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vite,tailwind" alt="HTML, CSS, React, Next.js, Vite, Tailwind CSS">
+</p>
+<p>
+  <strong>Backend, Databases & AI</strong><br>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres" alt="Node.js, Express, MongoDB, MySQL, PostgreSQL">
+  <br>
+  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini">
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs">
+</p>
+<p>
+  <strong>Tools & Platforms</strong><br>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,figma,vercel" alt="Git, GitHub, VS Code, Linux, Figma, Vercel">
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render">
+  <img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2">
+  <img src="https://img.shields.io/badge/Gazebo-6B8E23?style=flat-square&logo= gazebo&logoColor=white" alt="Gazebo">
+</p>
+<p>
+  <strong>Currently Exploring</strong><br>
+  <img src="https://img.shields.io/badge/ROS_2-Learning-22314E?style=flat-square&logo=ros&logoColor=white" alt="Exploring ROS 2">
+  <img src="https://img.shields.io/badge/Gazebo-Learning-6B8E23?style=flat-square" alt="Exploring Gazebo">
+  <img src="https://img.shields.io/badge/Generative_AI-Exploring-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Exploring Generative AI">
+</p>
 
 ---
 
@@ -84,19 +77,14 @@ I enjoy turning ideas into practical applications and learning how different tec
 
 ### 📜 Certifications
 
-IBM SkillsBuild:
-- Introduction to Generative AI
-- Foundations in Generative AI
-- Introduction to Large Language Models
-- IBM Granite Models for Software Development
-- Exploring Artificial Intelligence
-- Ethical Considerations for Generative AI
+**IBM SkillsBuild**
+- [Introduction to Generative AI](certificates/Introduction_to_Generative_AI.pdf)
+- [Foundations in Generative AI](certificates/Foundations_in_Generative_AI.pdf)
+- [Introduction to Large Language Models](certificates/Introduction_to_Large_Language_Models.pdf)
+- [IBM Granite Models for Software Development](certificates/IBM_Granite_Models_for_Software_Development.pdf)
+- [Exploring Artificial Intelligence](certificates/Exploring_Artificial_Intelligence.pdf)
+- [Ethical Considerations for Generative AI](certificates/Ethical_Considerations_for_Generative_AI.pdf)
 
 ---
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kritiiiprasad-11&show_icons=true&hide_border=true&rank_icon=github" height="165" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kritiiiprasad-11&layout=compact&hide_border=true" height="165" alt="Top languages">
-</p>
 
 <p align="center">✨ Always learning, building, and improving.</p>
