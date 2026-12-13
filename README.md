@@ -37,21 +37,19 @@ I enjoy turning ideas into practical applications and learning how different tec
   <strong>Backend, Databases & AI</strong><br>
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres" alt="Node.js, Express, MongoDB, MySQL, PostgreSQL">
   <br>
-  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini">
-  <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs">
+  <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white" alt="Google Gemini">
+  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=flat&logo=swagger&logoColor=white" alt="REST APIs">
 </p>
 <p>
   <strong>Tools & Platforms</strong><br>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,figma,vercel" alt="Git, GitHub, VS Code, Linux, Figma, Vercel">
   <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render">
-  <img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2">
-  <img src="https://img.shields.io/badge/Gazebo-6B8E23?style=flat-square&logoColor=white" alt="Gazebo">
 </p>
 <p>
   <strong>Currently Exploring</strong><br>
-  <img src="https://img.shields.io/badge/ROS_2-Learning-22314E?style=flat-square&logo=ros&logoColor=white" alt="Exploring ROS 2">
-  <img src="https://img.shields.io/badge/Gazebo-Learning-6B8E23?style=flat-square" alt="Exploring Gazebo">
-  <img src="https://img.shields.io/badge/Generative_AI-Exploring-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Exploring Generative AI">
+  <img src="https://img.shields.io/badge/ROS%202-22314E?style=flat&logo=ros&logoColor=white" alt="ROS 2">
+  <img src="https://img.shields.io/badge/Gazebo-6B8E23?style=flat&logoColor=white" alt="Gazebo">
+  <img src="https://img.shields.io/badge/Generative%20AI-8E75B2?style=flat&logo=googlegemini&logoColor=white" alt="Generative AI">
 </p>
 
 ---
