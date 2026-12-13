@@ -1,7 +1,7 @@
 <!-- Profile README for kritiiiprasad-11 -->
 
 <h1 align="center">Hi, I'm Kriti Prasad 👋</h1>
-<h3 align="center">Automation & Robotics Student | Full-Stack Developer | Exploring Generative AI</h3>
+<h3 align="center">Automation & Robotics Student | Full-Stack Developer | Exploring ROS 2, Gazebo & Generative AI</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/kriti-prasad11/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
