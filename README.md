@@ -45,7 +45,7 @@ I enjoy turning ideas into practical applications and learning how different tec
   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,figma,vercel" alt="Git, GitHub, VS Code, Linux, Figma, Vercel">
   <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render">
   <img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2">
-  <img src="https://img.shields.io/badge/Gazebo-6B8E23?style=flat-square&logo= gazebo&logoColor=white" alt="Gazebo">
+  <img src="https://img.shields.io/badge/Gazebo-6B8E23?style=flat-square&logoColor=white" alt="Gazebo">
 </p>
 <p>
   <strong>Currently Exploring</strong><br>
