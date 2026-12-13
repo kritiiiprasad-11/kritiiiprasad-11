@@ -36,20 +36,19 @@ I enjoy turning ideas into practical applications and learning how different tec
 <p>
   <strong>Backend, Databases & AI</strong><br>
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres" alt="Node.js, Express, MongoDB, MySQL, PostgreSQL">
-  <br>
-  <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white" alt="Google Gemini">
-  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=flat&logo=swagger&logoColor=white" alt="REST APIs">
+  <img src="assets/tech/gemini.svg" width="48" height="48" alt="Google Gemini">
+  <img src="assets/tech/rest-api.svg" width="48" height="48" alt="REST APIs">
 </p>
 <p>
   <strong>Tools & Platforms</strong><br>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,figma,vercel" alt="Git, GitHub, VS Code, Linux, Figma, Vercel">
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render">
+  <img src="assets/tech/render.svg" width="48" height="48" alt="Render">
 </p>
 <p>
   <strong>Currently Exploring</strong><br>
-  <img src="https://img.shields.io/badge/ROS%202-22314E?style=flat&logo=ros&logoColor=white" alt="ROS 2">
-  <img src="https://img.shields.io/badge/Gazebo-6B8E23?style=flat&logoColor=white" alt="Gazebo">
-  <img src="https://img.shields.io/badge/Generative%20AI-8E75B2?style=flat&logo=googlegemini&logoColor=white" alt="Generative AI">
+  <img src="assets/tech/ros2.svg" width="48" height="48" alt="ROS 2">
+  <img src="assets/tech/gazebo.svg" width="48" height="48" alt="Gazebo">
+  <img src="assets/tech/generative-ai.svg" width="48" height="48" alt="Generative AI">
 </p>
 
 ---
