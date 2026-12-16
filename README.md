@@ -41,14 +41,13 @@ I enjoy turning ideas into practical applications and learning how different tec
 </p>
 <p>
   <strong>Tools & Platforms</strong><br>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,figma,vercel" alt="Git, GitHub, VS Code, Linux, Figma, Vercel">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,figma,vercel,postman" alt="Git, GitHub, VS Code, Linux, Figma, Vercel, Postman">
   <img src="assets/tech/render.svg" width="48" height="48" alt="Render">
 </p>
 <p>
   <strong>Currently Exploring</strong><br>
   <img src="https://img.shields.io/badge/ROS%202-22314E?style=flat&logo=ros&logoColor=white" alt="ROS 2">
   <img src="https://img.shields.io/badge/Gazebo-6B8E23?style=flat&logoColor=white" alt="Gazebo">
-  <img src="assets/tech/generative-ai.svg" width="48" height="48" alt="Generative AI">
 </p>
 
 ---
