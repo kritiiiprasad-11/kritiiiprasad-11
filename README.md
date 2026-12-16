@@ -4,9 +4,9 @@
 <h3 align="center">Automation & Robotics Student | Full-Stack Developer | Exploring ROS 2, Gazebo & Generative AI</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/kriti-prasad11/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:kritiprasad2024@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="Kriti_Prasad_Resume.pdf"><img src="https://img.shields.io/badge/Resume-View_PDF-2E8B57?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"></a>
+  <a href="https://linkedin.com/in/kriti-prasad11/"><img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn"></a>
+  <a href="mailto:kritiprasad2024@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" height="48" alt="Email"></a>
+  <a href="Kriti_Prasad_Resume.pdf"><img src="assets/tech/resume.svg" width="48" height="48" alt="Resume"></a>
 </p>
 
 ---
